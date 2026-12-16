@@ -1,4 +1,5 @@
 # Sistem Pemilu CMC Polines 2027/2028
+https://pemilu.cmcpolines2027-2028.galeri.website/
 
 Aplikasi pemilihan Direktur dan Wakil Direktur CMC Polines periode 2027/2028. Proyek ini menyediakan halaman informasi pasangan calon, bilik suara digital untuk pemilih, serta panel admin untuk mengelola data pemilihan.
 
