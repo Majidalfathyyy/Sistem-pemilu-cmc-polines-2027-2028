@@ -41,11 +41,11 @@ Sistem ini dibuat untuk mendukung alur pemilihan organisasi secara daring. Pengu
 
 <table>
   <tr>
-    <td align="center"><strong>Beranda</strong><br><img src="Hasil/preview/Desktop1.jpg" alt="Beranda pemilihan pada desktop" width="360"></td>
-    <td align="center"><strong>Hasil pemilihan</strong><br><img src="Hasil/preview/Desktop-2.jpg" alt="Panel admin dan hasil pemilihan" width="360"></td>
+    <td align="center"><strong>Beranda</strong><br><img src="Hasil/preview/Desktop1.png" alt="Beranda pemilihan pada desktop" width="360"></td>
+    <td align="center"><strong>Hasil pemilihan</strong><br><img src="Hasil/preview/Desktop-2.png" alt="Panel admin dan hasil pemilihan" width="360"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Manajemen pemilih</strong><br><img src="Hasil/preview/Desktop-3.jpg" alt="Panel admin dan daftar pemilih" width="360"></td>
+    <td align="center"><strong>Manajemen pemilih</strong><br><img src="Hasil/preview/Desktop-3.png" alt="Panel admin dan daftar pemilih" width="360"></td>
     <td></td>
   </tr>
 </table>
@@ -54,11 +54,11 @@ Sistem ini dibuat untuk mendukung alur pemilihan organisasi secara daring. Pengu
 
 <table>
   <tr>
-    <td align="center"><strong>Beranda</strong><br><img src="Hasil/preview/Device-1.jpg" alt="Beranda pada perangkat seluler" width="220"></td>
-    <td align="center"><strong>Pasangan calon</strong><br><img src="Hasil/preview/Device-2.jpg" alt="Halaman pasangan calon pada perangkat seluler" width="220"></td>
+    <td align="center"><strong>Beranda</strong><br><img src="Hasil/preview/Device-1.jpeg" alt="Beranda pada perangkat seluler" width="220"></td>
+    <td align="center"><strong>Pasangan calon</strong><br><img src="Hasil/preview/Device-2.jpeg" alt="Halaman pasangan calon pada perangkat seluler" width="220"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Visi dan misi</strong><br><img src="Hasil/preview/Device-3.jpg" alt="Halaman visi dan misi pada perangkat seluler" width="220"></td>
+    <td align="center"><strong>Visi dan misi</strong><br><img src="Hasil/preview/Device-3.jpeg" alt="Halaman visi dan misi pada perangkat seluler" width="220"></td>
     <td></td>
   </tr>
 </table>
