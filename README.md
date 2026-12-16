@@ -42,10 +42,10 @@ Sistem ini dibuat untuk mendukung alur pemilihan organisasi secara daring. Pengu
 <table>
   <tr>
     <td align="center"><strong>Beranda</strong><br><img src="Hasil/Desktop1.png" alt="Beranda pemilihan pada desktop" width="360"></td>
-    <td align="center"><strong>Hasil pemilihan</strong><br><img src="Hasil/Desktop-2.png" alt="Panel admin dan hasil pemilihan" width="360"></td>
+    <td align="center"><strong>Hasil pemilihan</strong><br><img src="Hasil/Desktop2.png" alt="Panel admin dan hasil pemilihan" width="360"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Manajemen pemilih</strong><br><img src="Hasil/Desktop-3.png" alt="Panel admin dan daftar pemilih" width="360"></td>
+    <td align="center"><strong>Manajemen pemilih</strong><br><img src="Hasil/Desktop3.png" alt="Panel admin dan daftar pemilih" width="360"></td>
     <td></td>
   </tr>
 </table>
@@ -54,11 +54,11 @@ Sistem ini dibuat untuk mendukung alur pemilihan organisasi secara daring. Pengu
 
 <table>
   <tr>
-    <td align="center"><strong>Beranda</strong><br><img src="Hasil/Device-1.jpeg" alt="Beranda pada perangkat seluler" width="220"></td>
-    <td align="center"><strong>Pasangan calon</strong><br><img src="Hasil/Device-2.jpeg" alt="Halaman pasangan calon pada perangkat seluler" width="220"></td>
+    <td align="center"><strong>Beranda</strong><br><img src="Hasil/Device1.jpeg" alt="Beranda pada perangkat seluler" width="220"></td>
+    <td align="center"><strong>Pasangan calon</strong><br><img src="Hasil/Device2.jpeg" alt="Halaman pasangan calon pada perangkat seluler" width="220"></td>
   </tr>
   <tr>
-    <td align="center"><strong>Visi dan misi</strong><br><img src="Hasil/Device-3.jpeg" alt="Halaman visi dan misi pada perangkat seluler" width="220"></td>
+    <td align="center"><strong>Visi dan misi</strong><br><img src="Hasil/Device3.jpeg" alt="Halaman visi dan misi pada perangkat seluler" width="220"></td>
     <td></td>
   </tr>
 </table>
