@@ -2,8 +2,9 @@
 
 Aplikasi pemilihan Direktur dan Wakil Direktur CMC Polines periode 2027/2028. Proyek ini menyediakan halaman informasi pasangan calon, bilik suara digital untuk pemilih, serta panel admin untuk mengelola data pemilihan.
 
-> **Data contoh:** dump `database/db_pemilu_CMCPolines.sql` berisi akun seed untuk pengujian (1 admin dan 7 akun pemilih) serta 6 ballot contoh. Sesuai keterangan proyek, data tersebut adalah data uji. Pastikan tidak ada akun, kata sandi, atau suara nyata sebelum repositori dipublikasikan; kata sandi pada dump disimpan dalam teks biasa, jadi jangan gunakan ulang kredensial tersebut.
 **Demo online:** [Buka aplikasi Pemilu CMC Polines](https://pemilu.cmcpolines2027-2028.galeri.website/)
+
+> **Data contoh:** dump `database/db_pemilu_CMCPolines.sql` berisi akun seed untuk pengujian (1 admin dan 7 akun pemilih) serta 6 ballot contoh. Sesuai keterangan proyek, data tersebut adalah data uji. Pastikan tidak ada akun, kata sandi, atau suara nyata sebelum repositori dipublikasikan; kata sandi pada dump disimpan dalam teks biasa, jadi jangan gunakan ulang kredensial tersebut.
 
 ## Daftar isi
 
