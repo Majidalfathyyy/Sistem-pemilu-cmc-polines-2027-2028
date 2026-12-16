@@ -35,29 +35,31 @@ Sistem ini dibuat untuk mendukung alur pemilihan organisasi secara daring. Pengu
 
 ## Pratinjau aplikasi
 
-### Beranda
+### Desktop
 
-![Beranda pemilihan pada desktop](Hasil/Desktop1.png)
+<table>
+  <tr>
+    <td align="center"><strong>Beranda</strong><br><img src="Hasil/Desktop1.png" alt="Beranda pemilihan pada desktop" width="360"></td>
+    <td align="center"><strong>Hasil pemilihan</strong><br><img src="Hasil/Desktop%202.png" alt="Panel admin dan hasil pemilihan" width="360"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Manajemen pemilih</strong><br><img src="Hasil/Desktop%203.png" alt="Panel admin dan daftar pemilih" width="360"></td>
+    <td></td>
+  </tr>
+</table>
 
-### Panel admin — hasil pemilihan
+### Ponsel
 
-![Panel admin dan hasil pemilihan](Hasil/Desktop%202.png)
-
-### Panel admin — manajemen pemilih
-
-![Panel admin dan daftar pemilih](Hasil/Desktop%203.png)
-
-### Tampilan ponsel — beranda
-
-![Beranda pada perangkat seluler](Hasil/Device%201.jpeg)
-
-### Tampilan ponsel — pasangan calon
-
-![Halaman pasangan calon pada perangkat seluler](Hasil/Device%202.jpeg)
-
-### Tampilan ponsel — visi dan misi
-
-![Halaman visi dan misi pada perangkat seluler](Hasil/Device%203.jpeg)
+<table>
+  <tr>
+    <td align="center"><strong>Beranda</strong><br><img src="Hasil/Device%201.jpeg" alt="Beranda pada perangkat seluler" width="220"></td>
+    <td align="center"><strong>Pasangan calon</strong><br><img src="Hasil/Device%202.jpeg" alt="Halaman pasangan calon pada perangkat seluler" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Visi dan misi</strong><br><img src="Hasil/Device%203.jpeg" alt="Halaman visi dan misi pada perangkat seluler" width="220"></td>
+    <td></td>
+  </tr>
+</table>
 
 ## Teknologi
 
